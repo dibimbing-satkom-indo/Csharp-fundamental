@@ -1,0 +1,14 @@
+/Users/bowobudiprasetyo/Documents/dibimbing/MyfirstApp/bin/Debug/net8.0/MyfirstApp
+/Users/bowobudiprasetyo/Documents/dibimbing/MyfirstApp/bin/Debug/net8.0/MyfirstApp.deps.json
+/Users/bowobudiprasetyo/Documents/dibimbing/MyfirstApp/bin/Debug/net8.0/MyfirstApp.runtimeconfig.json
+/Users/bowobudiprasetyo/Documents/dibimbing/MyfirstApp/bin/Debug/net8.0/MyfirstApp.dll
+/Users/bowobudiprasetyo/Documents/dibimbing/MyfirstApp/bin/Debug/net8.0/MyfirstApp.pdb
+/Users/bowobudiprasetyo/Documents/dibimbing/MyfirstApp/obj/Debug/net8.0/MyfirstApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/bowobudiprasetyo/Documents/dibimbing/MyfirstApp/obj/Debug/net8.0/MyfirstApp.AssemblyInfoInputs.cache
+/Users/bowobudiprasetyo/Documents/dibimbing/MyfirstApp/obj/Debug/net8.0/MyfirstApp.AssemblyInfo.cs
+/Users/bowobudiprasetyo/Documents/dibimbing/MyfirstApp/obj/Debug/net8.0/MyfirstApp.csproj.CoreCompileInputs.cache
+/Users/bowobudiprasetyo/Documents/dibimbing/MyfirstApp/obj/Debug/net8.0/MyfirstApp.dll
+/Users/bowobudiprasetyo/Documents/dibimbing/MyfirstApp/obj/Debug/net8.0/refint/MyfirstApp.dll
+/Users/bowobudiprasetyo/Documents/dibimbing/MyfirstApp/obj/Debug/net8.0/MyfirstApp.pdb
+/Users/bowobudiprasetyo/Documents/dibimbing/MyfirstApp/obj/Debug/net8.0/MyfirstApp.genruntimeconfig.cache
+/Users/bowobudiprasetyo/Documents/dibimbing/MyfirstApp/obj/Debug/net8.0/ref/MyfirstApp.dll
