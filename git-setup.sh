@@ -37,7 +37,7 @@ git push -u origin main
 # Cek apakah ada pesan commit
 if [ -z "$1" ]; then
   echo "❌ Harap masukkan pesan commit. Contoh:"
-  echo "   ./git-setup-upload.sh \"first commit\""
+  echo "   ./git-setup.sh \"first commit\""
   exit 1
 fi
 
