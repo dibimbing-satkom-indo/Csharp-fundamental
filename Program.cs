@@ -197,49 +197,146 @@ class Program
 
         #region exercise
         //kalkulator
-        Console.WriteLine("==== kalkulator sederhana ===");
-        Console.WriteLine("Masukan Angka Pertama : ");
-        double angka1 = Convert.ToDouble(Console.ReadLine());
+        // Console.WriteLine("==== kalkulator sederhana ===");
+        // Console.WriteLine("Masukan Angka Pertama : ");
+        // double angka1 = Convert.ToDouble(Console.ReadLine());
 
-        Console.WriteLine("Masukan Angka Kedua : ");
-        double angka2 = Convert.ToDouble(Console.ReadLine());
+        // Console.WriteLine("Masukan Angka Kedua : ");
+        // double angka2 = Convert.ToDouble(Console.ReadLine());
 
-        Console.WriteLine("Pilih Operasi (+, -, *, /, %)");
-        string op = Console.ReadLine();
+        // Console.WriteLine("Pilih Operasi (+, -, *, /, %)");
+        // string op = Console.ReadLine();
 
-        double hasil = 0;
+        // double hasil = 0;
 
-        switch (op)
-        {
-            case "+":
-                hasil = angka1 + angka2;
-                break;
-            case "-":
-                hasil = angka1 - angka2;
-                break;
-            case "*":
-                hasil = angka1 * angka2;
-                break;
-            case "/":
-                if (angka2 != 0)
-                    hasil = angka1 / angka2;
-                else
-                    Console.WriteLine("error pembagian: pembagian dengan no tidak bisa");
-                break;
-            case "%":
-                hasil = angka1 % angka2;
-                break;
+        // switch (op)
+        // {
+        //     case "+":
+        //         hasil = angka1 + angka2;
+        //         break;
+        //     case "-":
+        //         hasil = angka1 - angka2;
+        //         break;
+        //     case "*":
+        //         hasil = angka1 * angka2;
+        //         break;
+        //     case "/":
+        //         if (angka2 != 0)
+        //             hasil = angka1 / angka2;
+        //         else
+        //             Console.WriteLine("error pembagian: pembagian dengan no tidak bisa");
+        //         break;
+        //     case "%":
+        //         hasil = angka1 % angka2;
+        //         break;
 
-            default:
-                Console.WriteLine("invalid operator");
-                break;
-        }
-        Console.WriteLine($"hasil: {hasil}");
+        //     default:
+        //         Console.WriteLine("invalid operator");
+        //         break;
+        // }
+        // Console.WriteLine($"hasil: {hasil}");
 
 
         #endregion
+        #region method
+        // SyaHello("bowo");
+        // var result = AddNumbers(2, 2);
+        // Console.WriteLine(result);
+        // PrintMessage();
+        // PrintMessage("hello world");
 
+        //var calculator = new Calculator();
+        // calculator.Add(2, 2, 3);
+        #endregion
+        #region List & dictionary
+        // var students = new List<string>() { "alice", "bob", "charlie", "diana" };
 
+        // //menambah elemen 
+        // students.Add("Eve");
+        // students.Insert(1, "Frank"); // insert di index 1
+
+        // //cara mengakses elemen
+        // Console.WriteLine($"Student pertama: {students[0]}");
+        // Console.WriteLine($"Jumlah Student: {students.Count}");
+
+        // //menghapus elemen
+        // students.Remove("charlie");
+        // students.RemoveAt(0); // remove berdsarkan index
+
+        // //mencari elemn
+        // bool hasAlice = students.Contains("alice");
+        // int indexOfbob = students.IndexOf("bob");
+
+        // for (int i = 0; i < students.Count; i++)
+        // {
+        //     Console.WriteLine($"{i + 1}. {students[i]}");
+        // }
+
+        // var studentStartwith = students.Where(s => s.StartsWith("a")).ToList();
+        // var orderStudent = students.OrderBy(s => s).ToList();
+
+        //Dictionary
+        // var age = new Dictionary<string, int>();
+        // age["alice"] = 20;
+        // age["alice"] = 25;
+        // age["bob"] = 30;
+
+        // Console.WriteLine(age["alice"]);
+        // foreach (var item in age)
+        // {
+        //     Console.WriteLine($"{item.Key}: {item.Value}");
+        // }
+        #endregion
+        #region class & Object
+
+        // var student1 = new Student("alice", 25, "123");
+        // student1.SetGpa(3.5);
+        // student1.DisplayInfo();
+
+        // Console.WriteLine("===================");
+
+        // var student2 = new Student("bob", 21, "113");
+        // student2.SetGpa(3.8);
+        // student2.DisplayInfo();
+
+        #endregion
+        #region Inheritance
+
+        // var dog = new Dog("Buddy", 3, "Golden Retriever");
+        // Console.WriteLine("====== Dog Info ======");
+        // dog.DisplayInfo();
+        // dog.MakeSound();
+        // dog.Fetch();
+        // dog.Sleep(); //method dari parent class 
+
+        #endregion
+        #region Pholymorpism
+
+        var employee = new List<Employee>();
+        employee.Add(new Employee("John Doe", 101, 50000));
+    
+
+        #endregion
     }
+
+    //method static
+    public static void SyaHello(string name)
+    {
+        Console.WriteLine($"Hello {name}");
+    }
+
+    //method dengan return value
+    private static int AddNumbers(int a, int b)
+    {
+        return a + b
+;
+    }
+
+    //method dengan parameter default
+    private static void PrintMessage(string msg = "default messages")
+    {
+        Console.WriteLine(msg);
+    }
+
 
 }

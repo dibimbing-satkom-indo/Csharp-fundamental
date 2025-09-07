@@ -12,3 +12,4 @@
 /Users/bowobudiprasetyo/Documents/dibimbing/MyfirstApp/obj/Debug/net8.0/MyfirstApp.pdb
 /Users/bowobudiprasetyo/Documents/dibimbing/MyfirstApp/obj/Debug/net8.0/MyfirstApp.genruntimeconfig.cache
 /Users/bowobudiprasetyo/Documents/dibimbing/MyfirstApp/obj/Debug/net8.0/ref/MyfirstApp.dll
+/Users/bowobudiprasetyo/Documents/dibimbing/MyfirstApp/obj/Debug/net8.0/MyfirstApp.sourcelink.json
